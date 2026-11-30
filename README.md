@@ -2,6 +2,25 @@
 
 A complete implementation of the **Apriori algorithm** for frequent itemset mining with **Hash Tree**, **Trie**, and **Hash Table Trie** data structures, designed for integration with Hadoop MapReduce framework.
 
+## Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Quick Start](#quick-start)
+- [Project Structure](#project-structure)
+- [Usage](#usage)
+- [Algorithm Details](#algorithm-details)
+- [MapReduce Integration](#mapreduce-integration)
+- [Configuration](#configuration)
+- [Code Organization](#code-organization)
+- [Type Definitions](#type-definitions)
+- [Memory Management](#memory-management)
+- [Performance Considerations](#performance-considerations)
+- [Contributing](#contributing)
+- [License](#license)
+- [Acknowledgments](#acknowledgments)
+- [Contact](#contact)
+
 ## Overview
 
 This project implements the Apriori algorithm for association rule mining in Ada. The implementation includes:
